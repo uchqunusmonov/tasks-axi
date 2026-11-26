@@ -35,6 +35,7 @@ The skill teaches your agent to run tasks-axi through `npx -y tasks-axi`, so the
 Just ask for anything that touches the backlog - filing or dispatching work, completing a task, finding dispatchable or held work - and the agent loads the skill on its own when it recognizes the task.
 
 `-g` installs the skill for all projects; drop it to install for the current project only.
+For **Jcode**, install the skill into `~/.jcode/skills/tasks-axi/` (or `$JCODE_HOME/skills/tasks-axi/`).
 
 ## Other Ways to Install
 
@@ -59,7 +60,7 @@ npm install -g tasks-axi
 tasks-axi setup hooks
 ```
 
-This installs a `SessionStart` hook for **Claude Code**, **Codex**, and **OpenCode** that surfaces the live backlog at the start of each session.
+This installs a `SessionStart` hook for **Claude Code**, **Codex**, **OpenCode**, and **Jcode** (`$JCODE_HOME/config.toml`, default `~/.jcode/config.toml`) that surfaces the live backlog at the start of each session.
 **Restart your agent session after running this** so the new hook takes effect.
 
 ## Usage

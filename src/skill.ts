@@ -12,7 +12,7 @@ export const SKILL_DESCRIPTION =
 export const SKILL_AUTHOR = "Kun Chen (kunchenguid)";
 
 // Extended frontmatter read by Nous Research's Hermes Agent harness; harnesses
-// that don't know these fields (e.g. Claude Code) ignore them.
+// that don't know these fields (e.g. Claude Code, Jcode) ignore them.
 export const HERMES_TAGS = ["tasks", "backlog", "planning", "dependencies"];
 export const HERMES_CATEGORY = "productivity";
 
